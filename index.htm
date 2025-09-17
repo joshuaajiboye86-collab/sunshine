@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <section class="contact-section">
+    <div class="container">
+      <h1>📩 Contact Us</h1>
+      <p class="intro">
+        We’d love to hear from you! Whether you’re ready to start your project, 
+        have a question about our services, or just want to say hello — 
+        we’re only a message away.
+      </p>
+
+      <!-- Contact Form -->
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <!-- Direct Contact -->
+      <div class="direct-contact">
+        <h2>📞 Direct Contact</h2>
+        <p>Email: <a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+        <p>Phone/WhatsApp: <a href="https://wa.me/234XXXXXXXXXX" target="_blank">+234 XXX XXX XXXX</a></p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="social-links">
+        <h2>🌍 Connect With Us</h2>
+        <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+        <a href="https://x.com/yourusername" target="_blank">X (Twitter)</a>
+        <a href="https://facebook.com/yourpage" target="_blank">Facebook</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+      </div>
+
+      <!-- Office Location -->
+      <div class="office">
+        <h2>📍 Our Office</h2>
+        <p>23 Digital Street, Ikeja, Lagos, Nigeria</p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..."
+          width="100%" height="300" style="border:0;" allowfullscreen 
+          loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <script src="contact.js"></script>
+</body>
+</html>
